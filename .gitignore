@@ -1,0 +1,15 @@
+# Model checkpoints
+saved/
+
+# Training logs
+log/
+log_tensorboard/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
